@@ -1,0 +1,199 @@
+.mb-4{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height:100%;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* เมนูต้ม */
+#bg-process{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ต้ม/เมนูต้ม.webp');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+
+/* เมนูผัด */
+#bg-process-2{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/เมนูผัด/สะตอผัดกุ้ง.webp');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+
+/* เมนูแกง */
+#bg-process-3{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/เมนูแกง/แนะนำแกงจืด1.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+/* เมนูทอด */
+#bg-process-4  {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/เมนูทอด/แนะนำสูตรอาหารไข่เจียว.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+/* เมนูเครื่องจิ้ม */
+#bg-process-5  {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/เมนูเครื่องจิ้ม/น้ำพริกอ่อง.webp');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+
+    .container {
+        margin: 5% auto;
+        max-width: 100%;
+    }
+    
+    .card{
+        height: 400px;
+    }
+
+    .card-img-top{
+        height: 14rem;
+    }
+    .row{
+        gap: 20px;
+       
+    }
+
+    .col{
+        display: grid;
+        justify-content: center;
+        width: 50%;
+        height: 100%;
+        margin-bottom: 40px;
+    }
+
+    .title-food{
+        font-size: 1.3rem;
+    }
+    
+    .title-food:hover{
+        color: #C51605;
+    }
+
+
+    h3 {
+        font-size: 1.5rem;
+        margin-top: 10px;
+    }
+
+    
+    p {
+        font-size: 1rem;
+        color: #555;
+    }
+
+  
+    h3 a:hover {
+        text-decoration: underline;
+        color: #C51605;
+    }
+
+    #process{
+        font-size: 16px;
+        font-weight: bold;
+        text-decoration: 3px underline;
+        text-underline-offset: 5px;
+        color: #C51605;
+    }
+    
+
+    @media screen and (max-width:1024px) {
+
+        /* เมนูเครื่องจิ้ม */
+        #bg-process-5  {
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/เมนูเครื่องจิ้ม/น้ำพริกอ่อง.webp');
+            background-size: cover;
+            background-position:center;
+            background-repeat: no-repeat;
+            width: 100%;
+            height: 45vh;
+        }
+
+        /* Style for the container */
+        .container {
+            margin: 20px auto;
+            max-width: 900px;
+        }
+        
+        /* Style for each column */
+        .col-6 {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+
+        }
+        .row{
+            flex-wrap: no-wrap;
+            margin-left: 1;
+        }
+    }
+
+    @media screen and (max-width:768px) {
+
+        /* เมนูเครื่องจิ้ม */
+        #bg-process-5  {
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/เมนูเครื่องจิ้ม/น้ำพริกอ่อง.webp');
+            background-size: cover;
+            background-position:center;
+            background-repeat: no-repeat;
+            width: 100%;
+            height: 30vh;
+        }
+
+        /* Style for the container */
+        .container {
+            margin: 20px auto;
+            max-width: 900px;
+        }
+        
+        /* Style for each column */
+        .col-6 {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+
+        }
+    }
+
+    @media screen and (max-width:576px) {
+
+        /* เมนูเครื่องจิ้ม */
+        #bg-process-5  {
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/เมนูเครื่องจิ้ม/น้ำพริกอ่อง.webp');
+            background-size: cover;
+            background-position:center;
+            background-repeat: no-repeat;
+            width: 100%;
+            height: 30vh;
+        }
+        /* Style for the container */
+        .container {
+            margin: 20px auto;
+            max-width: 900px;
+        }
+        
+    
+    }
+
+

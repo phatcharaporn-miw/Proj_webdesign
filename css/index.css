@@ -1,0 +1,518 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navbar */
+.container-fluid {
+    width: 100%;
+}
+
+.logo {
+    margin-left: 20px;
+}
+
+a {
+    margin-right: 5px;
+    text-decoration: none;
+    color: #000;
+}
+.nav-link {
+    color: black;
+}
+
+#dropdown {
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: 3px underline;
+    text-underline-offset: 5px;
+    color: #C51605;
+}
+
+#profile {
+    margin-right: 10px;
+    margin-left: 10px;
+    font-size: 2.2em;
+    color: #C51605;
+}
+
+#search {
+    height: 2.6em;
+    width: 300px;
+    margin-top: 0.5em;
+    border: none;
+}
+
+.btn {
+    font-size: 2em;
+    color: #C51605;
+}
+
+.menu,
+.secter,
+.helty {
+    display: flex;
+    justify-content: space-between;
+}
+
+.img {
+    width: 100%;
+    height: 350px;
+    /* border-radius: 20px; */
+    flex-shrink: 0;
+    background: url(../img/ประเภทอาหาร/ภาคกลาง/ต้มยำกุ้ง1.jpg)lightgray 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.img h1 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 64px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+#bt {
+    background-color: #C51605;
+    color: white;
+    border: none;
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    align-self: center;
+    margin: 30px 0px 0px 0px;
+}
+#bt:hover{
+    background-color: #ae1507;
+}
+
+.flex {
+    justify-content: center;
+}
+
+.content,
+.content2 {
+    width: 100%;
+}
+
+.container a {
+    margin-bottom: 10px;
+    display: block;
+    width: fit-content;
+    text-align: center;
+}
+.square {
+    width: 150px;
+    height: 100px;
+    flex-shrink: 0;
+    background-color: #C51605;
+    border-radius: 10px;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    display: flex;
+    font-size: 3em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.square:hover{
+    background-color: #ae1507;
+}
+
+.square img {
+    align-self: center;
+    width: 100px;
+    height: 100px;
+}
+
+.icon {
+    width: 100%;
+    height: 100%;
+}
+
+.secter a img {
+    width: 260px;
+    height: 160px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.child1 {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.text {
+    text-align: left;
+    margin-left: 20px;
+}
+
+.text h2 {
+    font-size: 1.6rem;
+}
+
+.secter a,
+.helty a {
+    display: inline;
+    width: fit-content;
+}
+
+.bg-type {
+    width: 11rem;
+    height: 7rem;
+    border-radius: 10px;
+}
+
+.healthy-main {
+    width: 260px;
+    height: 160px;
+    border-radius: 5px;
+}
+
+.child-img {
+    width: 260px;
+    height: 160px;
+    border-radius: 5px;
+    float: left;
+}
+
+#text-center {
+    color: #fff;
+    margin-left: auto;
+    margin-right: auto;
+}
+h4,h5{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #ae1507;
+}
+.explain{
+    font-size: 1.1rem;
+}
+.bt-ect {
+    width: 8rem;
+    height: 5.5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: #C51605;
+}
+
+.text-ect {
+    color: #C51605 ;
+    margin-top: 10px;
+    text-decoration: underline;
+}
+
+#text-health {
+    color: #000;
+}
+
+#header {
+    margin-left: 90px;
+    text-align: left;
+    padding: 5px;
+    display: flex;
+    justify-content: left;
+    justify-items: center;
+    width: 785px;
+}
+
+.dropdown-menu li {
+    position: relative;
+}
+
+.dropdown-menu .dropdown-submenu {
+    display: none;
+    position: absolute;
+    left: 100%;
+    top: -5px;
+}
+
+.dropdown-menu .dropdown-submenu-right {
+    right: 100%;
+    left: auto;
+}
+
+.dropdown-menu>li:hover>.dropdown-submenu {
+    display: block;
+    background-color: #f3f3f3;
+    padding-bottom: 10px;
+    text-align: center;
+    width: 30px;
+}
+
+.dropdown-menu>li:hover>.dropdown-submenu>li:hover {
+    background-color: #C1C0C0;
+    color: white;
+    margin-left: 0;
+}
+
+.menu-easy {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-right: 0;
+}
+
+.mnes1 {
+    flex-shrink: 0;
+    border-radius: 5px;
+    background-image: url(../img/หน้าหลัก/แนะนำสูตรอาหารไข่เจียว.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 378px;
+    width: 700px;
+    padding: 0;
+}
+.mnes2 {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+.mnes2 img{
+    width: 275px;
+    height: 150x;
+    border-radius: 5px;
+}
+.mnes2 img a {
+    background-color: #C51605;
+}
+#more{
+    width: 275px;
+    height: 185px;
+    border-radius: 5px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+#more:hover{
+    background-color: hsla(0, 3%, 6%, 0.4);
+}
+.view_more{
+   
+    display: flex;
+    justify-content: end;
+}
+.col-2 {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-around;
+    justify-items: flex-end;
+    width: fit-content;
+    margin-right: 10px;
+}
+
+.row-2 a {
+    margin-bottom: 0;
+    height: fit-content;
+}
+
+.row-2,
+.row-1 {
+    display: flex;
+    justify-self: flex-end;
+}
+#discover{
+    color: #fff;
+}
+#discover:hover{
+    color: #fff !important;    
+}
+strong{
+    color: #C51605;
+}
+
+
+/* กำหนดส่วนของ footer */
+footer {
+    background-color:#FFEE63;
+    color: #000;
+    padding: 10px 0;
+    margin-top: 30px;
+   
+}
+
+/* กำหนดส่วนของ footer-content */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* กำหนดส่วนของ footer-info */
+.footer-info {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+}
+
+.footer-info h3 {
+    
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-info p {
+    margin: 5px 0;
+}
+
+/* กำหนดส่วนของ footer-social */
+.footer-social {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-social h3 {
+    margin-top: 2.1rem;
+    font-size: 1.5rem;
+    /* margin-bottom: 10px; */
+}
+
+.footer-social ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-social ul li {
+    display: inline;
+    margin: 0 5px;
+}
+
+.footer-social ul li a {
+    max-width: 30px;
+    height: auto;
+}
+.foot{
+    width: 10%;
+    height: 100%;
+}
+
+
+/* 820 576 */
+@media screen and (max-width:820px) {
+    .img {
+        width: 100%;
+        height: 250px;
+    }
+    .img h1 {
+        color: rgb(255, 255, 255);
+        text-align: center;
+        font-size: 50px;
+        font-weight: bold;
+        margin-top: 30px;
+    }
+    #bt {
+        margin: 20px 0px 0px 15px;
+    }
+    .square {
+        width: 110px;
+    }
+    .secter a img {
+        width: 160px;
+        height: 140px;
+    }
+    .mnes2 {
+        display: grid;
+        grid-template-rows: auto auto;
+        grid-template-columns: auto auto;
+        justify-content: center;
+        margin-top: 20px;
+    }
+    .mnes2 img{
+        width: 345px;
+    }
+    .menu-easy{
+        justify-content: center;
+    }
+    .healthy-main {
+        width: 160px;
+        height: 140px;
+    }
+    #more{
+        width: 345px;
+        height: 230px;
+    }
+}
+@media screen and (max-width:576px){
+    .img {
+        width: 100%;
+        height: 250px;
+    }
+    .img h1 {
+        font-size: 30px;
+    }
+    .menu {
+        width: 310px;
+        display: grid;
+        grid-template-columns: auto;
+    }
+    .square {
+        width: 365px;
+        height: 60px;
+    }
+    .square img{
+        width: 90px;
+    }
+    .secter{
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+    .secter a img {
+        width: 180px;
+        height: 140px;
+    }
+    .menu-easy{
+        padding: 0;
+    }
+    .mnes1 {
+        height: 190px;
+        width: 360px;
+        padding: 0;
+    }
+    .mnes2 {
+        display: grid;
+        grid-template-rows: auto auto;
+        grid-template-columns: auto auto;
+        justify-content: center;
+        margin-top: 20px;
+    }
+    .mnes2 img{
+        width: 175px;
+    }
+    #more{
+        width: 170px;
+        height: 115px;
+    }
+    .helty{
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+    .helty img{
+        width: 170px;
+    }
+    .helty-main {
+        width: 570px;
+        height: 140px;
+    }
+    .child1{
+        display: grid;
+        grid-template-columns: auto;
+        justify-content: center;
+    }
+    .child1 img{
+        width: 360px;
+    }
+    .col-2{
+        margin: 0;
+    }
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>   <!-- link icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- link css -->
+    <link rel="stylesheet" href="./css/how_to_cook.css">
+    <link rel="stylesheet" href="./css/navbar.css">
+    <title>วิธีการทำอาหาร</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300&family=Bai+Jamjuree&display=swap"
+    rel="stylesheet">
+    <style>
+        body{
+        font-family: 'Bai Jamjuree', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <nav id="nav" class="navbar navbar-expand-lg navbar-light" style="background-color: #FFEE63">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation" style="background-color: #FFFF ">
+                <span class="navbar-toggler-icon "></span>
+            </button>
+            <a class="navbar-brand" href="index.html"><img src="img/Logo/Logo.png" width="60" alt="logo"></a>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ol class="navbar-nav  me-auto mb-2 mb-lg-0">
+                    <li class="nav-item-main">
+                        <a class="nav-link active" aria-current="page" href="index.html">หน้าหลัก</a>
+                    </li>
+                    <!-- dropdown -->
+                    <li class="nav-item dropdown" >
+                        <a class="nav-link dropdown-toggle" id="dropdown" data-bs-toggle="dropdown" href="ประเภทอาหาร.html" role="button">ประเภท</a>
+                        <ol class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./typefood_1.html">อาหารภาคเหนือ &#8250;</a>
+                                <ol class="dropdown-menu dropdown-submenu">
+                                    <li><a class="dropdown-item-1" href="./meatdish_1.html">อาหารคาว</a></li>
+                                    <li><a class="dropdown-item-1" href="./sweetfood_1.html">อาหารหวาน</a></li>
+                                    <li><a class="dropdown-item-1" href="./snack1.html">อาหารว่าง</a></li>
+                                </ol>
+                            </li>
+                            <li><a class="dropdown-item" href="./typefood_2.html">อาหารภาคกลาง &#8250;</a>
+                                <ol class="dropdown-menu dropdown-submenu">
+                                    <li><a class="dropdown-item-1" href="./meatdish_2.html">อาหารคาว</a></li>
+                                    <li><a class="dropdown-item-1" href="./sweetfood_2.html">อาหารหวาน</a></li>
+                                    <li><a class="dropdown-item-1" href="./snack2.html">อาหารว่าง</a></li>
+                                </ol>
+                            </li>
+                            <li><a class="dropdown-item" href="./typefood_3.html">อาหารภาคอีสาน &#8250;</a>
+                                <ol class="dropdown-menu dropdown-submenu">
+                                    <li><a class="dropdown-item-1" href="./meatdish_3.html">อาหารคาว</a></li>
+                                    <li><a class="dropdown-item-1" href="./sweetfood_3.html">อาหารหวาน</a></li>
+                                    <li><a class="dropdown-item-1" href="./snack3.html">อาหารว่าง</a></li>
+                                </ol>
+                            </li>
+                            <li><a class="dropdown-item" href="./typefood_4.html">อาหารภาคใต้ &#8250;
+                                </a>
+                                <ol class="dropdown-menu dropdown-submenu">
+                                    <li><a class="dropdown-item-1" href="./meatdish_4.html">อาหารคาว</a></li>
+                                    <li><a class="dropdown-item-1" href="./sweetfood_4.html">อาหารหวาน</a></li>
+                                    <li><a class="dropdown-item-1" href="./snack4.html">อาหารว่าง</a></li>
+                                </ol>
+                            </li>
+                        </ol>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark" data-bs-toggle="dropdown" href="#"
+                            role="button">กระบวนการทำ</a>
+                        <ol class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./simmer_menu.html">ต้ม</a></li>
+                            <li><a class="dropdown-item" href="./stirfry_menu.html">ผัด</a></li>
+                            <li><a class="dropdown-item" href="./curry_menu.html">แกง</a></li>
+                            <li><a class="dropdown-item" href="./fry_menu.html">ทอด</a></li>
+                            <li><a class="dropdown-item" href="./dip_menu.html">เครื่องจิ้ม</a></li>
+                        </ol>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./healthyfood-main.html">อาหารเพื่อสุขภาพ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./foodforKids-main.html">อาหารสำหรับเด็ก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./contact.html">ติดต่อเรา</a>
+                    </li>
+                </ol>
+
+                <!-- ปุ่มค้นหา -->
+                <form class="d-flex">
+                    <input class="form-control me-2 " type="search" placeholder="ค้นหา" aria-label="Search"  id="search">
+                    <a href="./foods_menu.html" class="btn"><i class='bx bx-search'></i></a>
+                </form>
+            </div>
+
+            <!-- profile -->
+            <a href="./profile.html"><i class='bx bxs-user-circle' id="profile"></i></a>
+        </div>
+    </nav>
+
+    <!-- breadcrumb -->
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="./ประเภทอาหาร.html">ประเภท</a></li>
+          <li class="breadcrumb-item"><a href="./typefood_2.html">อาหารภาคกลาง</a></li>
+          <li class="breadcrumb-item"><a href="./sweetfood_2.html">อาหารหวาน</a></li>
+          <li class="breadcrumb-item active" aria-current="page">ข้าวเหนียวมะม่วง</li>
+        </ol>
+      </nav>
+
+     
+        <div class="container mt-3">
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="./img/ประเภทอาหาร/ภาคกลาง/ของหวาน/ข้าวเหนียวมะม่วง.jpg" class="img-fluid" alt="ข้าวเหนียวมะม่วง">
+                    <h3 class="mt-3 text-center">วิธีการทำอาหาร</h3>
+                </div>
+            </div>
+        
+            <div class="tp_container-1 mt-4">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4 class="tp_title-1">วัตถุดิบ</h4>
+                        <ol>
+                            <li>ข้าวเหนียวเขี้ยวงู 1 กิโลกรัม</li>
+                            <li>หัวกะทิ 800 กรัม</li>
+                            <li>เกลือป่น ครึ่งช้อนชา</li>
+                            <li>น้ำตาลทราย 300 กรัม</li>
+                            <li>ใบเตยสด 4-5 ใบ</li>
+                        </ol>
+                    </div>
+                    <div class="col-md-6">
+                        <h4 class="tp_title-2">วีดีโอ</h4>
+                        <iframe class="video"  src="https://www.youtube.com/embed/t5hfE9uzo_o?si=4jwFQiJveBmsq0CZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="tp_container-2 mt-4">
+                <h4 class="tp_title-3">วิธีทำ</h4>
+                <ul>
+                    <li>ล้างข้าวเหนียวเขี้ยวงูให้สะอาดด้วยน้ำเปล่า ถ้าจะให้ดีควรแช่ด้วยสารส้มทิ้งไว้ 10 นาที แล้วซาวข้าวเหนียวจนน้ำออกเป็นสีใส </li>
+                    <li>แช่ข้าวเหนียวในน้ำสะอาดทิ้งไว้ 3-5 ชั่วโมง เพื่อเพิ่มความนุ่ม</li>
+                    <li>รินน้ำออกให้หมด และพักข้าวเหนียวเอาไว้จนสะเด็ดน้ำ หุงข้าวเหนียวในหม้อนึ่ง หรือซึ้ง (รองด้วยผ้าขาวบางก่อนนะคะ) หากทำกินเองที่บ้านก็สามารถหุงในหม้อหุงข้าวได้ และถ้าอยากเพิ่มความหอม ให้มัดใบเตยใส่ลงไปในหม้อนึ่งด้วย</li>
+                    <li>ระหว่างรอข้าวเหนียวสุก ให้เตรียมกะทิสำหรับมูน โดยเคี่ยวหัวกะทิ น้ำตาลทราย และเกลือในหม้อ ใช้ไฟอ่อนๆ ใส่ใบเตยลงไปเพื่อเพิ่มความหอม เคี่ยวจนน้ำตาลละลาย และส่วนผสมเข้ากันดี แล้วปิดไฟได้เลยhgdw</li>
+                    <li>เมื่อข้าวเหนียวสุกแล้ว ให้ใส่น้ำกะทิที่เคี่ยวแล้วลงไป ใช้ทัพพีผสมคลุกเคล้าอย่างเบามือ จนเม็ดข้าวเหนียวเริ่มร่วน แล้วปิดฝาทิ้งไว้ให้ระอุ 10-15 นาที ก็จะได้ข้าวเหนียวมูนหอมๆ รสชาติหวานมันเค็มแล้ว</li>
+                </ul>
+            </div>
+        
+            <div class="tp_container-3 ">
+                <h4 class="tp_title-4">เมนูเพิ่มเติม</h4>
+                <div class="row row-cols-md-4">
+                    <div class="col">
+                        <a href="./cooking-foodkid1.html"><img class="menu-purs img-fluid" src="./img/foodforkid/menu-kid2.jpg" alt="ฟักทองมันบด"></a>
+                        <span>ข้าวบดผักสามสี</span>
+                    </div>
+                    <div class="col">
+                        <a href="./cooking-foodkid1-3.html"><img class="menu-purs img-fluid" src="./img/foodforkid/menu-kid3.jpg" alt="ซุปข้าวโพด"></a>
+                        <span>ซุปข้าวโพด</span>
+                    </div>
+                    <div class="col">
+                        <a href="./cooking-foodkid1-2.html"><img class="menu-purs img-fluid" src="./img/foodforkid/menu-kid1.jpg" alt="ข้าวบดผักสามสี"></a>
+                        <span>ฟักทองมันบด</span>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        <footer>
+            <div class="footer-content">
+               
+                <div class="footer-info">
+                    <h3>ติดต่อเรา</h3>
+                    <p>เบอร์โทร: 0998765432</p>
+                    <p>อีเมล: MenuKuru@gmail.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>ติดตามเรา</h3>
+                    <ul>
+                        <li><a href="#"><img class="foot" src="./img/icon/facebook.png" alt="Facebook"></a></li>
+                        <li><a href="#"><img class="foot" src="./img/icon/twitter.png" alt="Twitter"></a></li>
+                        <li><a href="#"><img class="foot" src="./img/icon/ig.png" alt="Instagram"></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center p-4" style="background-color: #fde94e;">
+                &copy;Copyright 2023 MENUGURU. All rights reserved
+                <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+            </div>
+        </footer>
+    </body>
+   </html>

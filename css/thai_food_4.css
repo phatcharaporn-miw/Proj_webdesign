@@ -1,0 +1,282 @@
+/* ------------------------------------ภาคเหนือ------------------------------------------ */
+/* ของคาวภาคเหนือ */
+#bg-food1{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคเหนือ/bg-ไส้อั่ว.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+/* ของหวานภาคเหนือ */
+#bg-food2{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคเหนือ/ขนมเทียน.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+/* ของว่างภาคเหนือ */
+#bg-food3{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคเหนือ/กระบอง1.webp');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+
+/* ------------------------------------ภาคกลาง------------------------------------------ */
+
+/* ของคาวภาคกลาง */
+#bg-food4{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคกลาง/ต้มยำกุ้ง1.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+/* ของหวานภาคกลาง */
+#bg-food5{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคกลาง/ข้าวเหนียวมะม่วง.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+/* ของว่างภาคกลาง */
+#bg-food6{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคกลาง/ข้าวเกรียบปากหม้อ1.jpg ');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+
+/* ------------------------------------ภาคอีสาน------------------------------------------ */
+
+/* ของคาวภาคอีสาน */
+#bg-food7{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคอีสาน/buuiont62kit.webp');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+/* ของหวานภาคอีสาน */
+#bg-food8{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคอีสาน/ข้าวต้มมัด.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+/* ของว่างภาคอีสาน */
+#bg-food9{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคอีสาน/ข้าวจี่.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+
+/* ------------------------------------ภาคใต้------------------------------------------ */
+
+  /* ของคาวภาคใต้ */
+  #bg-food10{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคใต้/สะตอผัดกุ้ง.webp');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+  /* ของหวานภาคใต้ */
+  #bg-food11{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคใต้/โอ้เอ๋ว.png');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+  /* ของว่างภาคใต้ */
+  #bg-food12{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคใต้/ขนมพริกไทย.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 20px;
+}
+
+.mb-4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100%;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.card-title:hover{
+    color: #C51605;
+    cursor: pointer;
+}
+
+.img-fluid, .rounded-start{
+    height: 11.2rem;
+    width: 100%;
+}
+.card, .mb-3{
+    height: 180px;
+
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        margin: 5% auto;
+        max-width: 100%;
+        display: grid;
+        grid-template-columns: auto;
+        gap: 20px;
+    }
+        
+}
+@media screen and (max-width: 567px) {
+    #bg-food1{
+        background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/ประเภทอาหาร/ภาคเหนือ/bg-ไส้อั่ว.jpg');
+        background-size: cover;
+        background-position:center;
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 30vh;
+    }
+    .container-fluid {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .logo {
+        margin-left: 10px;
+    }
+
+    a {
+        margin-right: 3px;
+    }
+
+    #profile {
+        margin-right: 5px;
+        margin-left: 5px;
+        font-size: 1.5em;
+    }
+
+    #search {
+        height: 2.2em;
+        width: 200px;
+        margin-top: 0.3em;
+    }
+
+    .btn {
+        font-size: 1.8em;
+    }
+    
+    #bg {
+        height: 30vh;
+    }
+    
+    .mb-4 {
+        font-size: 2rem;
+    }
+
+    .container {
+        margin: 5% auto;
+        max-width: 100%;
+        display: grid;
+        grid-template-columns: auto;
+        gap: 20px;
+    }
+    .card, .mb-3{
+        height: auto;
+    }
+}
+/* กำหนดส่วนของ footer */
+footer {
+    background-color:#FFEE63;
+    color: #000;
+    padding: 10px 0;
+    margin-top: 30px;
+   
+}
+
+/* กำหนดส่วนของ footer-content */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* กำหนดส่วนของ footer-info */
+.footer-info {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+}
+
+.footer-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-info p {
+    margin: 5px 0;
+}
+
+/* กำหนดส่วนของ footer-social */
+.footer-social {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-social h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-social ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-social ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+.footer-social ul li a {
+    max-width: 30px;
+    height: auto;
+}
+.foot{
+    width: 10%;
+    height: 100%;
+}
+

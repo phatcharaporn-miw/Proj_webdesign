@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>   <!-- link icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- link css -->
+    <link rel="stylesheet" href="./css/navbar.css">
+    <link rel="stylesheet" href="./css/simmer_food.css">  
+    <!-- link font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300&family=Bai+Jamjuree&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Bai Jamjuree', sans-serif;
+        }
+    </style>
+    <title>กระบวนการทำอาหาร</title> 
+</head>
+<body>
+    <nav id="nav" class="navbar navbar-expand-lg navbar-light" style="background-color: #FFEE63">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation" style="background-color: #FFFF ">
+                <span class="navbar-toggler-icon "></span>
+            </button>
+            <a class="navbar-brand" href="index.html"><img src="img/Logo/Logo.png" width="60" alt="logo"></a>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav  me-auto mb-2 mb-lg-0">
+                    <li class="nav-item-main">
+                        <a class="nav-link active" aria-current="page" href="index.html">หน้าหลัก</a>
+                    </li>
+                    <!-- dropdown -->
+                    <li class="nav-item dropdown" >
+                        <a class="nav-link dropdown-toggle text-dark" data-bs-toggle="dropdown" href="ประเภทอาหาร.html" role="button">ประเภท</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./typefood_1.html">อาหารภาคเหนือ &#8250;</a>
+                                <ul class="dropdown-menu dropdown-submenu">
+                                    <li><a class="dropdown-item-1" href="./meatdish_1.html">อาหารคาว</a></li>
+                                    <li><a class="dropdown-item-1" href="./sweetfood_1.html">อาหารหวาน</a></li>
+                                    <li><a class="dropdown-item-1" href="./snack1.html">อาหารว่าง</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="dropdown-item" href="./typefood_2.html">อาหารภาคกลาง &#8250;</a>
+                                <ul class="dropdown-menu dropdown-submenu">
+                                    <li><a class="dropdown-item-1" href="./meatdish_2.html">อาหารคาว</a></li>
+                                    <li><a class="dropdown-item-1" href="./sweetfood_2.html">อาหารหวาน</a></li>
+                                    <li><a class="dropdown-item-1" href="./snack2.html">อาหารว่าง</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="dropdown-item" href="./typefood_3.html">อาหารภาคอีสาน &#8250;</a>
+                                <ul class="dropdown-menu dropdown-submenu">
+                                    <li><a class="dropdown-item-1" href="./meatdish_3.html">อาหารคาว</a></li>
+                                    <li><a class="dropdown-item-1" href="./sweetfood_3.html">อาหารหวาน</a></li>
+                                    <li><a class="dropdown-item-1" href="./snack3.html">อาหารว่าง</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="dropdown-item" href="./typefood_4.html">อาหารภาคใต้ &#8250;
+                                </a>
+                                <ul class="dropdown-menu dropdown-submenu">
+                                    <li><a class="dropdown-item-1" href="./meatdish_4.html">อาหารคาว</a></li>
+                                    <li><a class="dropdown-item-1" href="./sweetfood_4.html">อาหารหวาน</a></li>
+                                    <li><a class="dropdown-item-1" href="./snack4.html">อาหารว่าง</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" id="process" href="./cooking.html"
+                            role="button">กระบวนการทำ</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./simmer_menu.html">ต้ม</a></li>
+                            <li><a class="dropdown-item" href="./stirfry_menu.html">ผัด</a></li>
+                            <li><a class="dropdown-item" href="./curry_menu.html">แกง</a></li>
+                            <li><a class="dropdown-item" href="./fry_menu.html">ทอด</a></li>
+                            <li><a class="dropdown-item" href="./dip_menu.html">เครื่องจิ้ม</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./healthyfood-main.html">อาหารเพื่อสุขภาพ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./foodforKids-main.html">อาหารสำหรับเด็ก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./contact.html">ติดต่อเรา</a>
+                    </li>
+                </ul>
+
+                <!-- ปุ่มค้นหา -->
+                <form class="d-flex">
+                    <input class="form-control me-2 " type="search" placeholder="ค้นหา" aria-label="Search"  id="search">
+                    <a href="./foods_menu.html" class="btn"><i class='bx bx-search'></i></a>
+                </form>
+            </div>
+
+            <!-- profile -->
+            <a href="./profile.html"><i class='bx bxs-user-circle' id="profile"></i></a>
+        </div>
+    </nav>
+
+    <!-- breadcrumb -->
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="./cooking.html">กระบวนการทำอาหาร</a></li>
+          <li class="breadcrumb-item active" aria-current="page">เมนูเครื่องจิ้ม</li>
+        </ol>
+      </nav>
+
+     <!-- พื้นหลังรูปภาพ -->
+     <div class="content">
+        <div class="row">
+            <div class="col-6-lg-12" id="bg-process-5">
+                <h3  class="mb-4">เมนูเครื่องจิ้ม</h3>
+            </div>
+        </div>
+    </div>
+
+      <!-- ส่วนของเมนู -->
+      <div class="container">
+        <div class="row">
+          <div class="col">
+            <div class="card" style="width: 23rem;">
+                <img src="./img/เมนูเครื่องจิ้ม/น้ำพริกอ่อง.webp" class="card-img-top" alt="น้ำพริกอ่อง">
+                <div class="card-body">
+                    <a href="./cooking-dip-1.html" class="title-food">น้ำพริกอ่อง</a>
+                  <p class="card-text">น้ำพริกพื้นบ้านล้านนาที่รู้จักกันอย่างแพร่หลาย ลักษณะเด่นของน้ำพริกอ่อง คือ มีสีส้มของสีมะเขือเทศและพริกแห้ง ที่เคี่ยวจนเป็นน้ำขลุกขลิก มีสามรส คือ เปรี้ยว เค็ม เผ็ด เล็กน้อย และรสหวานตาม นิยมรับประทานกับผักสดหรือผักต้มก็ได้</p>
+                </div>
+              </div>
+          </div>
+          <div class="col">
+            <div class="card" style="width: 23rem;">
+                <img src="./img/เมนูเครื่องจิ้ม/น้ำพริกหนุ่มกับแคบหมู.jpg" class="card-img-top" alt="น้ำพริกหนุ่มกับแคบหมู">
+                <div class="card-body">
+                    <a href="./cooking-dip-2.html" class="title-food">น้ำพริกหนุ่มกับแคบหมู</a>
+                  <p class="card-text">น้ำพริกหนุ่ม อาหารพื้นบ้านที่ไม่มีใครไม่รู้จัก เป็นน้ำพริกที่มีส่วนผสมแตกต่างจากน้ำพริกของภาคอื่น โดยใช้พริกหนุ่ม หรือพริกมันเป็นส่วนผสมหลัก ผสมผสานกับส่วนผสมอื่น ๆ เพิ่มรสชาติ </p>
+                </div>
+              </div>
+          </div>
+          <div class="col">
+            <div class="card" style="width: 23rem;">
+                <img src="./img/เมนูเครื่องจิ้ม/น้ำพริกกะปิ.jpg" class="card-img-top" alt="น้ำพริกกะปิ">
+                <div class="card-body">
+                    <a href="" class="title-food">น้ำพริกกะปิ</a>
+                  <p class="card-text">“น้ำพริกกะปิ” เป็นเมนูคู่บ้าน คู่ครัวไทย หรือแม้กระทั่งร้านอาหารไทยที่มักจะทำน้ำพริกกะปิไว้ให้ลูกค้าตักเอง “น้ำพริกกะปิ” กินกับข้าวสวยอุ่นๆ ก็อร่อย กินแกล้มกับผักจิ้มหรือปลาทูก็เข้ากัน </p>
+                </div>
+              </div>
+          </div>
+        </div>
+          <div class="row">
+              <div class="col">
+                <div class="card" style="width: 23rem; ">
+                    <img src="./img/เมนูเครื่องจิ้ม/หลนกะปิ.jpg" class="card-img-top" alt="หลนกะปิ">
+                    <div class="card-body">
+                        <a href="" class="title-food">หลนกะปิ</a>
+                      <p class="card-text">เมนูอร่อยคู่ครัวไทย วิธีทำง่ายไม่ยุ่งยาก สามารถทำแล้วแช่ตู้เย็นเก็บไว้กินนานๆ ได้เลย</p>
+                    </div>
+                  </div>
+              </div>
+              <div class="col">
+                <div class="card" style="width: 23rem;">
+                    <img src="./img/เมนูเครื่องจิ้ม/หลนปูเค็ม.jpg" class="card-img-top" alt="หลนปูเค็ม">
+                    <div class="card-body">
+                        <a href="" class="title-food">หลนปูเค็ม</a>
+                      <p class="card-text">อาหารไทยง่ายๆ ที่มีเอกลักษณ์กว่าเครื่องจิ้มทั่วไปคือ การนำเอาวัตถุดิบอย่างของหมักดองรสเปรี้ยว หรือเค็ม เช่น เต้าเจี้ยว ปูเค็ม กะปิ หรือแม้แต่ปลาร้า มาผสมผสานปรุงรสกับหัวกะทิได้อย่างเข้ากัน ทำให้มีรสชาติอร่อยเข้มข้น</p>
+                    </div>
+                  </div>
+              </div>
+              <div class="col">
+                <div class="card" style="width: 23rem;">
+                    <img src="./img/เมนูเครื่องจิ้ม/หลนไข่เค็มหมูสับ.jpg" class="card-img-top" alt="หลนไข่เค็มหมูสับ">
+                    <div class="card-body">
+                        <a href="" class="title-food">หลนไข่เค็มหมูสับ</a>
+                      <p class="card-text">หลนไข่เค็มหมูสับ รสเค็ม เปรี้ยว และเผ็ดกลมกล่อม เหมาะกับคนไม่ชอบกลิ่นของหลนเต้าเจี้ยว  สีส้มสวยสดใสตัดกับสีเขียวของผักสด กินคู่ข้าวสวยร้อน ๆ อร่อยสุด ๆ ไปเลย</p>
+                    </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <footer>
+        <div class="footer-content">
+           
+            <div class="footer-info">
+                <h3>ติดต่อเรา</h3>
+                <p>เบอร์โทร: 0998765432</p>
+                <p>อีเมล: MenuKuru@gmail.com</p>
+            </div>
+            <div class="footer-social">
+                <h3>ติดตามเรา</h3>
+                <ul>
+                    <li><a href="#"><img class="foot" src="./img/icon/facebook.png" alt="Facebook"></a></li>
+                    <li><a href="#"><img class="foot" src="./img/icon/twitter.png" alt="Twitter"></a></li>
+                    <li><a href="#"><img class="foot" src="./img/icon/ig.png" alt="Instagram"></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center p-4" style="background-color: #fde94e;">
+            &copy;Copyright 2023 MENUGURU. All rights reserved
+            <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+        </div>
+    </footer>
+</body>
+</html>

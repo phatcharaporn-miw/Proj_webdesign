@@ -1,0 +1,25 @@
+.container tex-center{
+    display: grid;
+    
+}
+.row{
+    width: auto;
+    gap: 20px;
+}
+.col{
+    margin-top: 20px;
+    
+}
+.card{
+    height: 370px;
+}
+.card-img-top{
+    height: 11rem;
+}
+.title-food{
+    font-size: 1.3rem;
+}
+
+.title-food:hover{
+    color: #C51605;
+}

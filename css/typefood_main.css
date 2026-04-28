@@ -1,0 +1,215 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container-fluid {
+   width: 100%;
+}
+
+.logo {
+    margin-left: 20px;
+}
+
+a {
+    margin-right: 5px;
+    text-decoration: none;
+}
+
+a:visited {
+    color: black;
+}
+
+#dropdown {
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: 3px underline;
+    text-underline-offset: 5px;
+    color: #C51605
+}
+
+.dropdown-menu {
+    color: black;
+}
+
+#profile {
+    margin-right: 10px;
+    margin-left: 10px;
+    font-size: 2.2em;
+    color: #C51605;
+}
+#search{
+    height: 2.6em;
+    width:300px;
+    margin-top: 0.5em;
+}
+.btn{
+    font-size: 2em;
+    color: #C51605;
+}
+.container{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+} 
+
+
+#bg-type{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/หน้าหลัก/อาหารไทย.jpg');
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 45vh;
+}
+.mb-4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100%;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+#type-bg1, #type-bg2{
+    /* background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%); */
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 17rem;
+    border-radius: 10px;
+}
+#type-bg3, #type-bg4{
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    height: 11.4rem;
+    width: 17rem;
+    border-radius: 10px;
+}
+  
+  
+
+@media screen and (max-width: 567px) {
+    #bg-type{
+        background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/หน้าหลัก/อาหารไทย.jpg');
+        background-size: cover;
+        background-position:center;
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 30vh;
+    }
+    .container-fluid {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .logo {
+        margin-left: 10px;
+    }
+
+    a {
+        margin-right: 3px;
+    }
+
+    #profile {
+        margin-right: 5px;
+        margin-left: 5px;
+        font-size: 1.5em;
+    }
+
+    #search {
+        height: 2.2em;
+        width: 200px;
+        margin-top: 0.3em;
+    }
+
+    .btn {
+        font-size: 1.8em;
+    }
+    
+    #bg {
+        height: 30vh;
+    }
+    
+    .mb-4 {
+        font-size: 2rem;
+    }
+    
+    .container {
+        margin-top: 20px;
+    }
+    
+}
+/* กำหนดส่วนของ footer */
+footer {
+    background-color:#FFEE63;
+    color: #000;
+    padding: 10px 0;
+    margin-top: 30px;
+   
+}
+
+/* กำหนดส่วนของ footer-content */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* กำหนดส่วนของ footer-info */
+.footer-info {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+}
+
+.footer-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-info p {
+    margin: 5px 0;
+}
+
+/* กำหนดส่วนของ footer-social */
+.footer-social {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-social h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-social ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-social ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+.footer-social ul li a {
+    max-width: 30px;
+    height: auto;
+}
+.foot{
+    width: 10%;
+    height: 100%;
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Bai Jamjuree', sans-serif;
+}
+body{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.30) 100%), url('../img/หน้าหลัก/อาหารไทย.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; 
+}
+.container{
+    height: 100%;
+}
+.form{
+    width: 40%;
+}
+.btn{
+    background-color: #C51605;
+    color: white;
+    border: none;
+}
+.btn:hover{
+    color: #fff;
+    background-color: #C51605;
+}
+#social a{
+    font-size: 2rem;
+    margin: 10px;
+    color: black;
+}
+#social a:hover{
+    transform: scale(1.3);  
+    transition: .4s;        
+} 
+.section{
+    display: flex;
+    justify-content:center ;
+    margin-top: 4%;
+}
+@media (min-width:600px) and (max-width:899.99px) {
+    .section{
+        display: flex;
+        justify-content:center ;
+        margin-top: 40%;
+    }
+    .form{
+        width: 80%;
+    }
+}
+
+@media (min-width:450px) and (max-width:599.9px) {
+    .section{
+        display: flex;
+        justify-content:center ;
+        margin: 40% auto;
+    }
+    .form{
+        width: 80%;
+    }
+}
+
+@media screen and (max-width:449.99px) {
+    .section{
+        display: flex;
+        justify-content:center ;
+        margin: 2.5rem auto;
+    }
+    .form{
+        width: 90%;
+    }
+}
